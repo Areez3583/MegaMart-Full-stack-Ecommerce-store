@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+backend/config.json
+*.bak
+*.mdf
+*.ndf
+*.ldf
+*.zip
+*.rar
+*.7z
